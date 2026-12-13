@@ -1,3 +1,5 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
 streamlit
 python-dotenv
 huggingface_hub
@@ -11,3 +13,4 @@ langchain-huggingface
 langchain-classic
 sentence-transformers
 einops
+pysqlite3-binary; sys_platform == "linux"
